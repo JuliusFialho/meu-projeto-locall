@@ -21,6 +21,9 @@ app.UseHttpsRedirection();
 
 // --- ENDPOINTS DE TESTE ---
 
+
+
+
 // 1. Listar todos os produtos
 app.MapGet("/produtos", async (AppDbContext db) =>
 {

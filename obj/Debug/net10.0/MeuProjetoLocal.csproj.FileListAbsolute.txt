@@ -36,3 +36,4 @@
 /home/julius120/projetos/teste/MeuProjetoLocal/obj/Debug/net10.0/MeuProjetoLocal.pdb
 /home/julius120/projetos/teste/MeuProjetoLocal/obj/Debug/net10.0/MeuProjetoLocal.genruntimeconfig.cache
 /home/julius120/projetos/teste/MeuProjetoLocal/obj/Debug/net10.0/ref/MeuProjetoLocal.dll
+/home/julius120/projetos/teste/MeuProjetoLocal/obj/Debug/net10.0/MeuProjetoLocal.sourcelink.json
